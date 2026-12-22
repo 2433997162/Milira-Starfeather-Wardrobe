@@ -1,0 +1,6 @@
+Assemblies/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.zip

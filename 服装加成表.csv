@@ -1,0 +1,367 @@
+﻿款号,名称,分类,穿戴加成,布料,钢铁,普通皮革,推荐袜装,defName,属性字段,偏移量
+3-01,深蓝宫廷,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CK1,SocialImpact,0.08
+3-02,霜白薄纱,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CK3,SocialImpact,0.08
+3-03,蓝浪鱼尾,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CK4,SocialImpact,0.08
+3-04,雪缎束腰,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CK6,SocialImpact,0.08
+3-05,缎红特勤,3 · 礼裙,社交影响力 +8%,65,0,0,3-05 · 绯红斜缠腿带,MiliraAtelier_Item_CL6,SocialImpact,0.08
+3-06,暗夜圣职,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CN4,SocialImpact,0.08
+3-07,银灰礼典,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CN5,SocialImpact,0.08
+3-08,金链祭衣,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CN6,SocialImpact,0.08
+3-09,绀蓝长礼,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CU4,SocialImpact,0.08
+3-10,暗羽金边,3 · 礼裙,社交影响力 +8%,65,0,0,3-10 · 黑银雕花护胫,MiliraAtelier_Item_CW1,SocialImpact,0.08
+3-11,黑羽长绡,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CW4,SocialImpact,0.08
+3-12,金线长纱,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CW5,SocialImpact,0.08
+3-13,珍珠长裙,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CW6,SocialImpact,0.08
+3-14,黑色锋襟,3 · 礼裙,社交影响力 +8%,65,0,0,3-14 · 黑丝大格网袜,MiliraAtelier_Item_CX2,SocialImpact,0.08
+3-15,紫金王庭,3 · 礼裙,社交影响力 +8%,65,0,0,3-15 · 海军蓝镶金长靴,MiliraAtelier_Item_CX3,SocialImpact,0.08
+3-16,暗金裙甲,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CX5,SocialImpact,0.08
+3-17,蓝白礼袍,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CY1,SocialImpact,0.08
+3-18,圣堂蓝绶,3 · 礼裙,社交影响力 +8%,65,0,0,3-18 · 黑色细吊袜,MiliraAtelier_Item_CZ1,SocialImpact,0.08
+3-19,旅店侍应,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CZ4,SocialImpact,0.08
+3-20,翡翠密约,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_CI5,SocialImpact,0.08
+3-21,水蓝垂带,3 · 礼裙,社交影响力 +8%,65,0,0,3-21 · 珍珠白丝袜,MiliraAtelier_Item_BU1,SocialImpact,0.08
+3-22,圣女·授徽,3 · 礼裙,社交影响力 +10%,65,0,0,3-22 · 象牙金边花袜,MiliraAtelier_Item_BR1,SocialImpact,0.1
+3-23,侧腰圆环,3 · 礼裙,社交影响力 +8%,65,0,0,3-23 · 曜黑大腿袜,MiliraAtelier_Item_BF6,SocialImpact,0.08
+3-24,月桂女神,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_G2,SocialImpact,0.08
+3-25,月纱星幕,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_D2,SocialImpact,0.08
+3-26,墨烟黑纱,3 · 礼裙,社交影响力 +8%,65,0,0,3-26 · 烟棕花边吊袜,MiliraAtelier_Item_DA3,SocialImpact,0.08
+3-27,鎏金星纱,3 · 礼裙,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_DA6,SocialImpact,0.08
+4-01,浮花青绸,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,,MiliraAtelier_Item_CM1,MoveSpeed,0.1
+4-02,白紫短袍,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-02 · 圣金星形单腿环,MiliraAtelier_Item_CN3,MoveSpeed,0.1
+4-03,紫红偶像,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-03 · 玫紫双条吊袜,MiliraAtelier_Item_CP3,MoveSpeed,0.1
+4-04,深蓝斜裙,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CU6,MoveSpeed,0.1
+4-05,墨绿人偶,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-05 · 红丝绳白花袜,MiliraAtelier_Item_CY4,MoveSpeed,0.1
+4-06,沙漠青玉,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,,MiliraAtelier_Item_CY5,MoveSpeed,0.1
+4-07,锻造围腰,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-07 · 不对称交扣袜,MiliraAtelier_Item_CZ2,MoveSpeed,0.1
+4-08,偶像紫纱,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CZ6,MoveSpeed,0.1
+4-09,紫夜燕尾,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-09 · 深紫扇贝吊袜,MiliraAtelier_Item_CH1,MoveSpeed,0.1
+4-10,晴空金链,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-10 · 天蓝花边腿环,MiliraAtelier_Item_CH2,MoveSpeed,0.1
+4-11,珊瑚领巾,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-11 · 珊瑚粉腿环,MiliraAtelier_Item_CH3,MoveSpeed,0.1
+4-12,柑橘层裙,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-12 · 香草金扣白袜,MiliraAtelier_Item_CH4,MoveSpeed,0.1
+4-13,粉黑舞台,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-13 · 黑色交叉单侧袜,MiliraAtelier_Item_CH5,MoveSpeed,0.1
+4-14,宝蓝抽绳,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-14 · 细金链腿环,MiliraAtelier_Item_CJ3,MoveSpeed,0.1
+4-15,赤色骑行,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-15 · 单边黑扣长袜,MiliraAtelier_Item_CC3,MoveSpeed,0.1
+4-16,紫夜织带,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-16 · 紫色细网袜,MiliraAtelier_Item_CC5,MoveSpeed,0.1
+4-17,冰晶舞衣,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-17 · 冰蓝亮边长袜,MiliraAtelier_Item_CD1,MoveSpeed,0.1
+4-18,深蓝银链,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-18 · 靛蓝丝袜,MiliraAtelier_Item_CD4,MoveSpeed,0.1
+4-19,象牙花嫁,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-19 · 香槟色花袜,MiliraAtelier_Item_CE1,MoveSpeed,0.1
+4-20,紫晶夜宴,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-20 · 黑色蕾丝吊带袜,MiliraAtelier_Item_CE2,MoveSpeed,0.1
+4-21,红幕歌剧,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-21 · 暗黑菱格连裤袜,MiliraAtelier_Item_CE4,MoveSpeed,0.1
+4-22,铃兰新娘,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-22 · 樱粉花边丝袜,MiliraAtelier_Item_CE5,MoveSpeed,0.1
+4-23,酒红藤刺,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-23 · 黑色红缎交带袜,MiliraAtelier_Item_CE6,MoveSpeed,0.1
+4-24,酒红双V,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,3-23 · 曜黑大腿袜,MiliraAtelier_Item_CA1,MoveSpeed,0.1
+4-25,冰蓝尖摆,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-25 · 蓝白竖纹长袜,MiliraAtelier_Item_CA2,MoveSpeed,0.1
+4-26,粉黑螺旋,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,3-23 · 曜黑大腿袜,MiliraAtelier_Item_CA3,MoveSpeed,0.1
+4-27,折角裙撑,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-27 · 绯红长袜,MiliraAtelier_Item_CA6,MoveSpeed,0.1
+4-28,黑白珠帘,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,3-23 · 曜黑大腿袜,MiliraAtelier_Item_CB1,MoveSpeed,0.1
+4-29,珊瑚抽绳,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-29 · 蜜桃白蕾丝袜,MiliraAtelier_Item_CB2,MoveSpeed,0.1
+4-30,单肩云领,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-30 · 茄紫亮面连裤袜,MiliraAtelier_Item_CB4,MoveSpeed,0.1
+4-31,藏银折扇,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-31 · 珍珠白长袜,MiliraAtelier_Item_CB5,MoveSpeed,0.1
+4-32,橙黑背带,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-32 · 橙黑横纹长袜,MiliraAtelier_Item_CB6,MoveSpeed,0.1
+4-33,铜金侧扣,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-33 · 可可亮丝连裤袜,MiliraAtelier_Item_BU2,MoveSpeed,0.1
+4-34,亮青双环,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-34 · 亮青网袜,MiliraAtelier_Item_BU4,MoveSpeed,0.1
+4-35,双环 · 樱桃红,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-35 · 樱桃红网袜,MiliraAtelier_Item_BU4_01,MoveSpeed,0.1
+4-36,双环 · 玫粉,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-36 · 玫粉网袜,MiliraAtelier_Item_BU4_02,MoveSpeed,0.1
+4-37,双环 · 紫罗兰,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-37 · 紫罗兰网袜,MiliraAtelier_Item_BU4_03,MoveSpeed,0.1
+4-38,双环 · 宝蓝,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-38 · 宝蓝网袜,MiliraAtelier_Item_BU4_04,MoveSpeed,0.1
+4-39,双环 · 翡翠绿,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-39 · 翡翠绿网袜,MiliraAtelier_Item_BU4_05,MoveSpeed,0.1
+4-40,双环 · 日落橙,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-40 · 日落橙网袜,MiliraAtelier_Item_BU4_06,MoveSpeed,0.1
+4-41,双环 · 曜石黑,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-41 · 曜石黑网袜,MiliraAtelier_Item_BU4_07,MoveSpeed,0.1
+4-42,双环 · 珍珠白,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-42 · 珍珠白网袜,MiliraAtelier_Item_BU4_08,MoveSpeed,0.1
+4-43,双环 · 香槟金,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-43 · 香槟金网袜,MiliraAtelier_Item_BU4_09,MoveSpeed,0.1
+4-44,双环 · 玫瑰金,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-44 · 玫瑰金网袜,MiliraAtelier_Item_BU4_10,MoveSpeed,0.1
+4-45,双环 · 冷铬银,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-45 · 冷铬银网袜,MiliraAtelier_Item_BU4_11,MoveSpeed,0.1
+4-46,双环 · 酒红,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-46 · 酒红网袜,MiliraAtelier_Item_BU4_12,MoveSpeed,0.1
+4-47,红纱吊带,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-47 · 黑咖通勤丝袜,MiliraAtelier_Item_BS5,MoveSpeed,0.1
+4-48,祖母绿环,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-48 · 黑色网袜,MiliraAtelier_Item_BN3,MoveSpeed,0.1
+4-49,珠白双弧,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-12 · 香草金扣白袜,MiliraAtelier_Item_BP5,MoveSpeed,0.1
+4-50,爱心侧扣,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-50 · 黑纱玫红交带,MiliraAtelier_Item_BM3,MoveSpeed,0.1
+4-51,心形镂空,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-51 · 浅粉蕾丝吊袜,MiliraAtelier_Item_BF2,MoveSpeed,0.1
+4-52,缎面抽绳,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-52 · 雪白薄纱袜,MiliraAtelier_Item_BF4,MoveSpeed,0.1
+4-53,芭蕾排练,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-12 · 香草金扣白袜,MiliraAtelier_Item_BG2,MoveSpeed,0.1
+4-54,酒红羽领,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-54 · 暗红玫瑰纹袜,MiliraAtelier_Item_J2,MoveSpeed,0.1
+4-55,流金碎光,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-55 · 流金深咖网袜,MiliraAtelier_Item_J5,MoveSpeed,0.1
+4-56,玫瑰飞行,4 · 短裙,移动速度 +0.1 格/秒,45,0,0,4-56 · 黑色星屑连裤袜,MiliraAtelier_Item_L5,MoveSpeed,0.1
+4-57,星月魔女,4 · 短裙,研究速度 +7%,45,0,0,4-57 · 星月白金长袜,MiliraAtelier_Item_M2,ResearchSpeed,0.07
+5-01,碧水轻纱,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CM6,MoveSpeed,0.12
+5-02,游侠短斗篷,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-02 · 旅者绑腿,MiliraAtelier_Item_CO5,MoveSpeed,0.12
+5-03,沙海飘纱,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-03 · 日轮金环,MiliraAtelier_Item_CO6,MoveSpeed,0.12
+5-04,宝蓝金边,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-04 · 星图暗纹连裤袜,MiliraAtelier_Item_CU5,MoveSpeed,0.12
+5-05,轻白泳装,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-05 · 金绡单腿绑带,MiliraAtelier_Item_CV2,MoveSpeed,0.12
+5-06,靛蓝系带,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CV4,MoveSpeed,0.12
+5-07,白瓷浪花,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CV5,MoveSpeed,0.12
+5-08,金环风舞,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,4-14 · 细金链腿环,MiliraAtelier_Item_CV6,MoveSpeed,0.12
+5-09,白纱花嫁,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-09 · 霜白蕾丝长袜,MiliraAtelier_Item_CW2,MoveSpeed,0.12
+5-10,缠绷秘术,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-10 · 米白缠布腿饰,MiliraAtelier_Item_CY6,MoveSpeed,0.12
+5-11,青柠应援,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CH6,MoveSpeed,0.12
+5-12,烟灰霓虹,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-12 · 黑带拼接街头袜,MiliraAtelier_Item_CI3,MoveSpeed,0.12
+5-13,浅海白浪,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CJ1,MoveSpeed,0.12
+5-14,钴蓝粉纱,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-14 · 粉花链腿环,MiliraAtelier_Item_CJ2,MoveSpeed,0.12
+5-15,黑白水花,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-15 · 黑白褶边单环,MiliraAtelier_Item_CJ5,MoveSpeed,0.12
+5-16,碧海薄纱,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,4-14 · 细金链腿环,MiliraAtelier_Item_CJ6,MoveSpeed,0.12
+5-17,紫巾星光,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-17 · 暗咖破洞袜,MiliraAtelier_Item_CF2,MoveSpeed,0.12
+5-18,白纱花结,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CG2,MoveSpeed,0.12
+5-19,青碧潮汐,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CG3,MoveSpeed,0.12
+5-20,蓝白浪花,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_CG4,MoveSpeed,0.12
+5-21,沙岸先锋,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-21 · 双道黑腿环,MiliraAtelier_Item_CG6,MoveSpeed,0.12
+5-22,青金祭舞,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-22 · 孔雀蓝渔网袜,MiliraAtelier_Item_CE3,MoveSpeed,0.12
+5-23,蓝纱对开,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CB3,MoveSpeed,0.12
+5-24,红缎礼结,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-24 · 薄黑点纹吊带袜,MiliraAtelier_Item_BT6,MoveSpeed,0.12
+5-25,黑樱桃,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-25 · 黑花酒红吊袜,MiliraAtelier_Item_BN1,MoveSpeed,0.12
+5-26,绕颈流苏,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-26 · 黑金圆扣吊袜,MiliraAtelier_Item_AM10,MoveSpeed,0.12
+5-27,罂粟剪影,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-27 · 黑蕾丝罂粟吊袜,MiliraAtelier_Item_AN5,MoveSpeed,0.12
+5-28,珊瑚礁影,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-28 · 香槟金闪纱袜,MiliraAtelier_Item_AU10,MoveSpeed,0.12
+5-29,青金披帛,5 · 两件套,交易价格改善 +2%,40,0,0,5-29 · 绀蓝金扣花边袜,MiliraAtelier_Item_AW2,TradePriceImprovement,0.02
+5-30,葡萄垂珠,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-30 · 葡萄酒红蕾丝袜,MiliraAtelier_Item_AW6,MoveSpeed,0.12
+5-31,白沙薄雾,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,3-22 · 象牙金边花袜,MiliraAtelier_Item_AW7,MoveSpeed,0.12
+5-32,天鹅绒猫,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-32 · 肉球纹绒袜,MiliraAtelier_Item_AX9,MoveSpeed,0.12
+5-33,藤花垂影,5 · 两件套,种植工作速度 +6%,40,0,0,5-33 · 藤花白吊袜,MiliraAtelier_Item_AE6,PlantWorkSpeed,0.06
+5-34,紫绶墨心,5 · 两件套,移动速度 +0.12 格/秒,40,0,0,5-34 · 烟茶破洞丝袜,MiliraAtelier_Item_VioletHeart,MoveSpeed,0.12
+6-01,冰晶披领,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-01 · 冰蓝枝叶绣袜,MiliraAtelier_Item_CK5,GeneralLaborSpeed,0.05
+6-02,绿野医者,6 · 连体衣,治疗质量 +5%,50,0,0,6-02 · 细咖啡绕腿绳,MiliraAtelier_Item_CO4,MedicalTendQuality,0.05
+6-03,雪蓝舞衣,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-03 · 单侧暖棕丝袜,MiliraAtelier_Item_CP1,GeneralLaborSpeed,0.05
+6-04,紫夜燕尾,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-04 · 紫夜菱格网袜,MiliraAtelier_Item_CP2,GeneralLaborSpeed,0.05
+6-05,黑羽夜幕,6 · 连体衣,一般劳动速度 +5%,50,0,0,4-30 · 茄紫亮面连裤袜,MiliraAtelier_Item_CP5,GeneralLaborSpeed,0.05
+6-06,青羽绒边,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-06 · 黑茶亮面连裤袜,MiliraAtelier_Item_CP6,GeneralLaborSpeed,0.05
+6-07,白衣急救,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-07 · 深灰红线护腿,MiliraAtelier_Item_CS6,GeneralLaborSpeed,0.05
+6-08,黑白竞速,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-08 · 炭黑机械长靴,MiliraAtelier_Item_CT3,GeneralLaborSpeed,0.05
+6-09,紫光机车,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-09 · 冷紫机车长靴,MiliraAtelier_Item_CT5,GeneralLaborSpeed,0.05
+6-10,暗纹披风,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-10 · 黑莓玫瑰吊袜,MiliraAtelier_Item_CU1,GeneralLaborSpeed,0.05
+6-11,星紫魔女,6 · 连体衣,研究速度 +7%,50,0,0,,MiliraAtelier_Item_CU3,ResearchSpeed,0.07
+6-12,黑红锁链,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-12 · 深红髋带长靴,MiliraAtelier_Item_CX1,GeneralLaborSpeed,0.05
+6-13,赤黑深渊,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-13 · 暗铜护胫,MiliraAtelier_Item_CX4,GeneralLaborSpeed,0.05
+6-14,夜翼银饰,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-14 · 暮色绣花长袜,MiliraAtelier_Item_CX6,GeneralLaborSpeed,0.05
+6-15,漆黑潜影,6 · 连体衣,一般劳动速度 +5%,50,0,0,4-33 · 可可亮丝连裤袜,MiliraAtelier_Item_CI2,GeneralLaborSpeed,0.05
+6-16,清凉警戒,6 · 连体衣,一般劳动速度 +5%,50,0,0,,MiliraAtelier_Item_CJ4,GeneralLaborSpeed,0.05
+6-17,黑羽假面,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-04 · 紫夜菱格网袜,MiliraAtelier_Item_CF1,GeneralLaborSpeed,0.05
+6-18,贝光绮梦,6 · 连体衣,一般劳动速度 +5%,50,0,0,5-09 · 霜白蕾丝长袜,MiliraAtelier_Item_CF3,GeneralLaborSpeed,0.05
+6-19,黑白影缎,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-19 · 黑色单环连裤袜,MiliraAtelier_Item_CF4,GeneralLaborSpeed,0.05
+6-20,霓虹节拍,6 · 连体衣,一般劳动速度 +5%,50,0,0,,MiliraAtelier_Item_CF6,GeneralLaborSpeed,0.05
+6-21,赤海船长,6 · 连体衣,谈判能力 +6%,50,0,0,6-21 · 红金髋环,MiliraAtelier_Item_CG1,NegotiationAbility,0.06
+6-22,深紫夜海,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-22 · 金丝双层腿链,MiliraAtelier_Item_CG5,GeneralLaborSpeed,0.05
+6-23,白瓷鳍片,6 · 连体衣,一般劳动速度 +5%,50,0,0,,MiliraAtelier_Item_CD3,GeneralLaborSpeed,0.05
+6-24,玫瑰金,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-24 · 玫瑰金细吊袜,MiliraAtelier_Item_BP2,GeneralLaborSpeed,0.05
+6-25,斜肩舞者,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-25 · 细黑菱格网袜,MiliraAtelier_Item_SH3,GeneralLaborSpeed,0.05
+6-26,绛紫侧扣,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-26 · 紫色缎结长袜,MiliraAtelier_Item_AL2,GeneralLaborSpeed,0.05
+6-27,墨绿绞花,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-27 · 墨绿绞花吊袜,MiliraAtelier_Item_AR8,GeneralLaborSpeed,0.05
+6-28,发条舞姬,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-28 · 铜环米白蕾丝吊袜,MiliraAtelier_Item_AX1,GeneralLaborSpeed,0.05
+6-29,红幕启封,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-29 · 金穗黑吊袜,MiliraAtelier_Item_AX4,GeneralLaborSpeed,0.05
+6-30,绯红挂颈,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-30 · 暗红细边长袜,MiliraAtelier_Item_AI3,GeneralLaborSpeed,0.05
+6-31,暮蝠翼影,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-31 · 暮紫蝠翼吊袜,MiliraAtelier_Item_AH3,GeneralLaborSpeed,0.05
+6-32,黑白分界,6 · 连体衣,一般劳动速度 +5%,50,0,0,6-32 · 黑白反色长袜,MiliraAtelier_Item_X1,GeneralLaborSpeed,0.05
+7-01,梦境斗篷,7 · 斗篷,精神崩溃临界值 -2%,65,0,0,,MiliraAtelier_Item_CZ3,MentalBreakThreshold,-0.02
+7-02,高地披肩,7 · 斗篷,搬运量 +5,65,0,0,,MiliraAtelier_Item_N3,CarryingCapacity,5
+8-01,白紫长襟,8 · 短披挂,谈判能力 +5%,45,0,0,8-01 · 浅紫细带腿环,MiliraAtelier_Item_CK2,NegotiationAbility,0.05
+8-02,青绿肩纱,8 · 短披挂,谈判能力 +5%,45,0,0,8-02 · 白色交绕腿带,MiliraAtelier_Item_CV1,NegotiationAbility,0.05
+8-03,暗红弯月,8 · 短披挂,谈判能力 +5%,45,0,0,8-03 · 黑底金藤长袜,MiliraAtelier_Item_CF5,NegotiationAbility,0.05
+8-04,银缎窄片,8 · 短披挂,谈判能力 +5%,45,0,0,8-04 · 紫色双吊带袜,MiliraAtelier_Item_CA4,NegotiationAbility,0.05
+9-01,紫衫白裙,9 · 通勤,研究速度 +6%,55,0,0,,MiliraAtelier_Item_CL1,ResearchSpeed,0.06
+9-02,奶油窄裙,9 · 通勤,研究速度 +6%,55,0,0,9-02 · 可可色双扣吊袜,MiliraAtelier_Item_CL2,ResearchSpeed,0.06
+9-03,海军蓝领,9 · 通勤,研究速度 +6%,55,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CL4,ResearchSpeed,0.06
+9-04,玫粉贝雷,9 · 通勤,研究速度 +6%,55,0,0,4-31 · 珍珠白长袜,MiliraAtelier_Item_CP4,ResearchSpeed,0.06
+9-05,单肩皮衣,9 · 通勤,研究速度 +6%,55,0,0,4-47 · 黑咖通勤丝袜,MiliraAtelier_Item_CT4,ResearchSpeed,0.06
+9-06,银灰秘书,9 · 通勤,研究速度 +6%,55,0,0,9-06 · 银扣通勤吊袜,MiliraAtelier_Item_CD2,ResearchSpeed,0.06
+9-07,红缎马甲,9 · 通勤,研究速度 +6%,55,0,0,9-07 · 酒红连裤袜,MiliraAtelier_Item_CD5,ResearchSpeed,0.06
+9-08,酒红低领,9 · 通勤,研究速度 +6%,55,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_BH1,ResearchSpeed,0.06
+9-09,解扣百褶,9 · 通勤,研究速度 +6%,55,0,0,9-09 · 黑环拼接网袜,MiliraAtelier_Item_BH2,ResearchSpeed,0.06
+9-10,正装秘书,9 · 通勤,研究速度 +6%,55,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_ST1,ResearchSpeed,0.06
+10-01,黑色密使,10 · 长裤,交易价格改善 +2%,55,0,0,,MiliraAtelier_Item_CL3,TradePriceImprovement,0.02
+10-02,黑色长裤,10 · 长裤,搬运量 +6,55,0,0,,MiliraAtelier_Item_CL5,CarryingCapacity,6
+10-03,褐皮旅人,10 · 长裤,搬运量 +6,55,0,0,,MiliraAtelier_Item_CO3,CarryingCapacity,6
+10-04,黄黑破洞,10 · 长裤,搬运量 +6,55,0,0,,MiliraAtelier_Item_CT1,CarryingCapacity,6
+10-05,灰蓝阔裤,10 · 长裤,搬运量 +6,55,0,0,,MiliraAtelier_Item_CV3,CarryingCapacity,6
+11-01,红枫浴衣,11 · 和风,精神崩溃临界值 -2%,60,0,0,,MiliraAtelier_Item_CM2,MentalBreakThreshold,-0.02
+11-02,浅樱和服,11 · 和风,精神崩溃临界值 -2%,60,0,0,,MiliraAtelier_Item_CM3,MentalBreakThreshold,-0.02
+11-03,白金交襟,11 · 和风,精神崩溃临界值 -2%,60,0,0,11-03 · 红棕交叉腿带,MiliraAtelier_Item_CM4,MentalBreakThreshold,-0.02
+11-04,红绳温泉,11 · 和风,精神崩溃临界值 -2%,60,0,0,,MiliraAtelier_Item_CM5,MentalBreakThreshold,-0.02
+11-05,绯色神社,11 · 和风,精神崩溃临界值 -2%,60,0,0,11-05 · 白底红结长袜,MiliraAtelier_Item_CZ5,MentalBreakThreshold,-0.02
+11-06,折光百褶,11 · 和风,精神崩溃临界值 -2%,60,0,0,11-06 · 暖棕长袜,MiliraAtelier_Item_CD6,MentalBreakThreshold,-0.02
+12-01,绿金祷词,12 · 制服,全局工作速度 +3%,60,0,0,12-01 · 橄榄灰连裤袜,MiliraAtelier_Item_CN1,WorkSpeedGlobal,0.03
+12-02,深蓝修院,12 · 制服,全局学习系数 +4%,60,0,0,,MiliraAtelier_Item_CN2,GlobalLearningFactor,0.04
+12-03,白金肩甲,12 · 制服,全局工作速度 +3%,60,0,0,12-03 · 铜扣斜腿带,MiliraAtelier_Item_CQ1,WorkSpeedGlobal,0.03
+12-04,深蓝短褶,12 · 制服,全局工作速度 +3%,60,0,0,4-31 · 珍珠白长袜,MiliraAtelier_Item_CR1,WorkSpeedGlobal,0.03
+12-05,金穗军礼,12 · 制服,全局工作速度 +3%,60,0,0,12-05 · 深蓝军靴,MiliraAtelier_Item_CR2,WorkSpeedGlobal,0.03
+12-06,暗红军披,12 · 制服,全局工作速度 +3%,60,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CR3,WorkSpeedGlobal,0.03
+12-07,海军剑领,12 · 制服,全局工作速度 +3%,60,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_CR4,WorkSpeedGlobal,0.03
+12-08,金线燕尾,12 · 制服,全局工作速度 +3%,60,0,0,12-05 · 深蓝军靴,MiliraAtelier_Item_CR5,WorkSpeedGlobal,0.03
+12-09,红衣猎手,12 · 制服,全局工作速度 +3%,60,0,0,4-27 · 绯红长袜,MiliraAtelier_Item_CR6,WorkSpeedGlobal,0.03
+13-01,皮草绑带,13 · 皮装,种植工作速度 +7%,60,0,15,13-01 · 皮革搭扣护腿,MiliraAtelier_Item_CO1,PlantWorkSpeed,0.07
+13-02,森林皮甲,13 · 皮装,种植工作速度 +8%,60,0,15,13-02 · 苔绿皮革长靴,MiliraAtelier_Item_CO2,PlantWorkSpeed,0.08
+13-03,重工装甲,13 · 皮装,种植工作速度 +7%,60,0,15,13-03 · 工坊铜扣长靴,MiliraAtelier_Item_CQ4,PlantWorkSpeed,0.07
+14-01,圣银板甲,14 · 轻甲,搬运量 +5,65,30,0,14-01 · 青玉镶金护胫,MiliraAtelier_Item_CQ2,CarryingCapacity,5
+14-02,冰蓝骑装,14 · 轻甲,搬运量 +5,65,30,0,14-02 · 白银骑士护胫,MiliraAtelier_Item_CQ3,CarryingCapacity,5
+14-03,苍羽银甲,14 · 轻甲,搬运量 +5,65,30,0,14-03 · 银甲镂花长靴,MiliraAtelier_Item_CQ5,CarryingCapacity,5
+14-04,霜刃礼服,14 · 轻甲,搬运量 +5,65,30,0,14-04 · 银蓝护胫,MiliraAtelier_Item_CW3,CarryingCapacity,5
+14-05,黑羽短披,14 · 轻甲,搬运量 +5,65,30,0,14-05 · 墨铁尖纹靴,MiliraAtelier_Item_CY3,CarryingCapacity,5
+14-06,白瓷回路,14 · 轻甲,搬运量 +5,65,30,0,14-06 · 紫晶扣带长靴,MiliraAtelier_Item_CI6,CarryingCapacity,5
+15-01,蓝金铠裙,15 · 围裙,一般劳动速度 +6%,45,0,0,,MiliraAtelier_Item_CQ6,GeneralLaborSpeed,0.06
+15-02,暖棕围裙,15 · 围裙,烹饪速度 +8%,45,0,0,15-02 · 巧克力吊带袜,MiliraAtelier_Item_CS1,CookSpeed,0.08
+15-03,黑白燕尾,15 · 围裙,清洁速度 +10%,45,0,0,15-03 · 摩卡双扣吊袜,MiliraAtelier_Item_CS2,CleaningSpeed,0.1
+15-04,浅蓝高衩,15 · 围裙,烹饪速度 +8%,45,0,0,15-04 · 黑白斜切花边袜,MiliraAtelier_Item_CS3,CookSpeed,0.08
+15-05,童话短裙,15 · 围裙,烹饪速度 +8%,45,0,0,11-06 · 暖棕长袜,MiliraAtelier_Item_CS4,CookSpeed,0.08
+15-06,薄荷围裙,15 · 围裙,清洁速度 +10%,45,0,0,4-31 · 珍珠白长袜,MiliraAtelier_Item_CS5,CleaningSpeed,0.1
+15-07,冰晶图纹,15 · 围裙,烹饪速度 +8%,45,0,0,15-07 · 浅蓝白条长袜,MiliraAtelier_Item_CY2,CookSpeed,0.08
+16-01,绯红运动,16 · 运动,移动速度 +0.18 格/秒,45,0,0,,MiliraAtelier_Item_CT2,MoveSpeed,0.18
+16-02,格纹外搭,16 · 运动,移动速度 +0.18 格/秒,45,0,0,16-02 · 学院双条长袜,MiliraAtelier_Item_CT6,MoveSpeed,0.18
+16-03,街头涂鸦,16 · 运动,移动速度 +0.18 格/秒,45,0,0,4-31 · 珍珠白长袜,MiliraAtelier_Item_CI1,MoveSpeed,0.18
+17-01,黑紫蕾丝,17 · 短裤,建造速度 +6%,40,0,0,17-01 · 深咖花纹长袜,MiliraAtelier_Item_CU2,ConstructionSpeed,0.06
+17-02,钴蓝代号,17 · 短裤,建造速度 +6%,40,0,0,6-25 · 细黑菱格网袜,MiliraAtelier_Item_CI4,ConstructionSpeed,0.06
+17-03,红带炭黑,17 · 短裤,建造速度 +6%,40,0,0,17-03 · 破洞黑网袜,MiliraAtelier_Item_CC1,ConstructionSpeed,0.06
+17-04,霓粉牛仔,17 · 短裤,建造速度 +6%,40,0,0,17-04 · 玫红网袜,MiliraAtelier_Item_CC2,ConstructionSpeed,0.06
+17-05,橙色口袋,17 · 短裤,建造速度 +6%,40,0,0,17-05 · 白色运动条纹袜,MiliraAtelier_Item_CC4,ConstructionSpeed,0.06
+17-06,薄荷腰包,17 · 短裤,建造速度 +6%,40,0,0,17-06 · 深炭灰长袜,MiliraAtelier_Item_CC6,ConstructionSpeed,0.06
+17-07,菱腰短裤,17 · 短裤,建造速度 +6%,40,0,0,6-25 · 细黑菱格网袜,MiliraAtelier_Item_CA5,ConstructionSpeed,0.06
+17-08,透纱牛仔,17 · 短裤,建造速度 +6%,40,0,0,,MiliraAtelier_Item_DB1,ConstructionSpeed,0.06
+3-05,绯红斜缠腿带,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redwrap,MoveSpeed,0.04
+3-10,黑银雕花护胫,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_greyboot,MoveSpeed,0.04
+3-14,黑丝大格网袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_fishblack,MoveSpeed,0.04
+3-15,海军蓝镶金长靴,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_navyboot,MoveSpeed,0.04
+3-18,黑色细吊袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_garterblack,MoveSpeed,0.04
+3-21,珍珠白丝袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Pearl,MoveSpeed,0.04
+3-22,象牙金边花袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_creamgold,MoveSpeed,0.04
+3-23,曜黑大腿袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_espresso,MoveSpeed,0.04
+3-26,烟棕花边吊袜,3 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_smokelace,MoveSpeed,0.04
+4-02,圣金星形单腿环,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_whitegold,MoveSpeed,0.04
+4-03,玫紫双条吊袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_idol,MoveSpeed,0.04
+4-04,烟灰连裤袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_charcoal,MoveSpeed,0.04
+4-05,红丝绳白花袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redlace,MoveSpeed,0.04
+4-07,不对称交扣袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_oddblack,MoveSpeed,0.04
+4-09,深紫扇贝吊袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_violet,MoveSpeed,0.04
+4-10,天蓝花边腿环,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_skyband,MoveSpeed,0.04
+4-11,珊瑚粉腿环,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_rosering,MoveSpeed,0.04
+4-12,香草金扣白袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_ivory,MoveSpeed,0.04
+4-13,黑色交叉单侧袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_asymblack,MoveSpeed,0.04
+4-14,细金链腿环,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_goldthin,MoveSpeed,0.04
+4-15,单边黑扣长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_buckle,MoveSpeed,0.04
+4-16,紫色细网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_violetnet,MoveSpeed,0.04
+4-17,冰蓝亮边长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_iceblue,MoveSpeed,0.04
+4-18,靛蓝丝袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_stocknavy,MoveSpeed,0.04
+4-19,香槟色花袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_champagnelace,MoveSpeed,0.04
+4-20,黑色蕾丝吊带袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blacklace,MoveSpeed,0.04
+4-21,暗黑菱格连裤袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sourcenet,MoveSpeed,0.04
+4-22,樱粉花边丝袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_roselace,MoveSpeed,0.04
+4-23,黑色红缎交带袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redcross,MoveSpeed,0.04
+4-25,蓝白竖纹长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_whitestripes,MoveSpeed,0.04
+4-27,绯红长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_scarlet,MoveSpeed,0.04
+4-29,蜜桃白蕾丝袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_peachlace,MoveSpeed,0.04
+4-30,茄紫亮面连裤袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_aubergine,MoveSpeed,0.04
+4-31,珍珠白长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_pearl,MoveSpeed,0.04
+4-32,橙黑横纹长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_tiger,MoveSpeed,0.04
+4-33,可可亮丝连裤袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_chocotights,MoveSpeed,0.04
+4-34,亮青网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Azure,MoveSpeed,0.04
+4-35,樱桃红网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_01,MoveSpeed,0.04
+4-36,玫粉网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_02,MoveSpeed,0.04
+4-37,紫罗兰网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_03,MoveSpeed,0.04
+4-38,宝蓝网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_04,MoveSpeed,0.04
+4-39,翡翠绿网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_05,MoveSpeed,0.04
+4-40,日落橙网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_06,MoveSpeed,0.04
+4-41,曜石黑网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_07,MoveSpeed,0.04
+4-42,珍珠白网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_08,MoveSpeed,0.04
+4-43,香槟金网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_09,MoveSpeed,0.04
+4-44,玫瑰金网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_10,MoveSpeed,0.04
+4-45,冷铬银网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_11,MoveSpeed,0.04
+4-46,酒红网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_BU4_12,MoveSpeed,0.04
+4-47,黑咖通勤丝袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_office,MoveSpeed,0.04
+4-48,黑色网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Onyx,MoveSpeed,0.04
+4-50,黑纱玫红交带,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blackrose,MoveSpeed,0.04
+4-51,浅粉蕾丝吊袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_pinklace,MoveSpeed,0.04
+4-52,雪白薄纱袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sheerwhite,MoveSpeed,0.04
+4-54,暗红玫瑰纹袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_rosenet,MoveSpeed,0.04
+4-55,流金深咖网袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_cocoanet,MoveSpeed,0.04
+4-56,黑色星屑连裤袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_starglitter,MoveSpeed,0.04
+4-57,星月白金长袜,4 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_moon,MoveSpeed,0.04
+5-02,旅者绑腿,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_tanwrap,MoveSpeed,0.04
+5-03,日轮金环,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sungold,MoveSpeed,0.04
+5-04,星图暗纹连裤袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_astro,MoveSpeed,0.04
+5-05,金绡单腿绑带,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_goldwrap,MoveSpeed,0.04
+5-09,霜白蕾丝长袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_whitelace,MoveSpeed,0.04
+5-10,米白缠布腿饰,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_wrapivory,MoveSpeed,0.04
+5-12,黑带拼接街头袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_street,MoveSpeed,0.04
+5-14,粉花链腿环,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_petal,MoveSpeed,0.04
+5-15,黑白褶边单环,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_frill,MoveSpeed,0.04
+5-17,暗咖破洞袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_riptights,MoveSpeed,0.04
+5-21,双道黑腿环,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_doubleband,MoveSpeed,0.04
+5-22,孔雀蓝渔网袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_tealnet,MoveSpeed,0.04
+5-24,薄黑点纹吊带袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_dots,MoveSpeed,0.04
+5-25,黑花酒红吊袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redlaceblack,MoveSpeed,0.04
+5-26,黑金圆扣吊袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blackgold,MoveSpeed,0.04
+5-27,黑蕾丝罂粟吊袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_poppy,MoveSpeed,0.04
+5-28,香槟金闪纱袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sandgold,MoveSpeed,0.04
+5-29,绀蓝金扣花边袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_navygold,MoveSpeed,0.04
+5-30,葡萄酒红蕾丝袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_wine,MoveSpeed,0.04
+5-32,肉球纹绒袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_paw,MoveSpeed,0.04
+5-33,藤花白吊袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_lilac,MoveSpeed,0.04
+5-34,烟茶破洞丝袜,5 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_VioletSmoke,MoveSpeed,0.04
+6-01,冰蓝枝叶绣袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_frost,MoveSpeed,0.04
+6-02,细咖啡绕腿绳,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_thinbrown,MoveSpeed,0.04
+6-03,单侧暖棕丝袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_halfchoco,MoveSpeed,0.04
+6-04,紫夜菱格网袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_plumnet,MoveSpeed,0.04
+6-06,黑茶亮面连裤袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_smoke,MoveSpeed,0.04
+6-07,深灰红线护腿,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_nurse,MoveSpeed,0.04
+6-08,炭黑机械长靴,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_techboot,MoveSpeed,0.04
+6-09,冷紫机车长靴,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_biker,MoveSpeed,0.04
+6-10,黑莓玫瑰吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_noirlace,MoveSpeed,0.04
+6-12,深红髋带长靴,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redboot,MoveSpeed,0.04
+6-13,暗铜护胫,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_bronzeboot,MoveSpeed,0.04
+6-14,暮色绣花长袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blackfloral,MoveSpeed,0.04
+6-19,黑色单环连裤袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blackband,MoveSpeed,0.04
+6-21,红金髋环,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_pirategold,MoveSpeed,0.04
+6-22,金丝双层腿链,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sunleg,MoveSpeed,0.04
+6-24,玫瑰金细吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blush,MoveSpeed,0.04
+6-25,细黑菱格网袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_blacknet,MoveSpeed,0.04
+6-26,紫色缎结长袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_plumbow,MoveSpeed,0.04
+6-27,墨绿绞花吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_pine,MoveSpeed,0.04
+6-28,铜环米白蕾丝吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_clock,MoveSpeed,0.04
+6-29,金穗黑吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_fringe,MoveSpeed,0.04
+6-30,暗红细边长袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_redstripe,MoveSpeed,0.04
+6-31,暮紫蝠翼吊袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_plum,MoveSpeed,0.04
+6-32,黑白反色长袜,6 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_duotone,MoveSpeed,0.04
+8-01,浅紫细带腿环,8 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_violetstraps,MoveSpeed,0.04
+8-02,白色交绕腿带,8 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_whitewrap,MoveSpeed,0.04
+8-03,黑底金藤长袜,8 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_goldfloral,MoveSpeed,0.04
+8-04,紫色双吊带袜,8 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_purpleband,MoveSpeed,0.04
+9-02,可可色双扣吊袜,9 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_cocoa,MoveSpeed,0.04
+9-06,银扣通勤吊袜,9 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_officegarter,MoveSpeed,0.04
+9-07,酒红连裤袜,9 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_oxblood,MoveSpeed,0.04
+9-09,黑环拼接网袜,9 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_netband,MoveSpeed,0.04
+11-03,红棕交叉腿带,11 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_umberwrap,MoveSpeed,0.04
+11-05,白底红结长袜,11 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_shrine,MoveSpeed,0.04
+11-06,暖棕长袜,11 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_coffeeplain,MoveSpeed,0.04
+12-01,橄榄灰连裤袜,12 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_darkolive,MoveSpeed,0.04
+12-03,铜扣斜腿带,12 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_bronzeribbon,MoveSpeed,0.04
+12-05,深蓝军靴,12 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_officer,MoveSpeed,0.04
+13-01,皮革搭扣护腿,13 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_brownstrap,MoveSpeed,0.04
+13-02,苔绿皮革长靴,13 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_moss,MoveSpeed,0.04
+13-03,工坊铜扣长靴,13 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_copperboot,MoveSpeed,0.04
+14-01,青玉镶金护胫,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_jadeboot,MoveSpeed,0.04
+14-02,白银骑士护胫,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_silverboot,MoveSpeed,0.04
+14-03,银甲镂花长靴,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_laceboot,MoveSpeed,0.04
+14-04,银蓝护胫,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_steelboot,MoveSpeed,0.04
+14-05,墨铁尖纹靴,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_ironboot,MoveSpeed,0.04
+14-06,紫晶扣带长靴,14 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_purpleboot,MoveSpeed,0.04
+15-02,巧克力吊带袜,15 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_coffee,MoveSpeed,0.04
+15-03,摩卡双扣吊袜,15 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_mocha,MoveSpeed,0.04
+15-04,黑白斜切花边袜,15 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_tuxlace,MoveSpeed,0.04
+15-07,浅蓝白条长袜,15 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_bluestripe,MoveSpeed,0.04
+16-02,学院双条长袜,16 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sport,MoveSpeed,0.04
+17-01,深咖花纹长袜,17 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_florallace,MoveSpeed,0.04
+17-03,破洞黑网袜,17 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_ripnet,MoveSpeed,0.04
+17-04,玫红网袜,17 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_hotnet,MoveSpeed,0.04
+17-05,白色运动条纹袜,17 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_sportwhite,MoveSpeed,0.04
+17-06,深炭灰长袜,17 · 配袜,移动速度 +0.04 格/秒,12,0,0,,MiliraAtelier_Item_Leg_darkcoal,MoveSpeed,0.04
+18-01,星幕晚宴,18 · 碧蓝档案,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_Style18_01,SocialImpact,0.08
+18-02,午夜兔影,18 · 碧蓝档案,交易价格改善 +2%,45,0,0,,MiliraAtelier_Item_Style18_02,TradePriceImprovement,0.02
+18-03,湿透白衬,18 · 碧蓝档案,移动速度 +0.12 格/秒,40,0,0,,MiliraAtelier_Item_Style18_03,MoveSpeed,0.12
+18-04,玄龙金绣,18 · 碧蓝档案,研究速度 +6%,60,0,0,,MiliraAtelier_Item_Style18_04,ResearchSpeed,0.06
+18-05,蓝链晚礼,18 · 碧蓝档案,社交影响力 +8%,65,0,0,,MiliraAtelier_Item_Style18_05,SocialImpact,0.08
+18-06,圣咏偶像,18 · 碧蓝档案,精神崩溃临界值 -2%,55,0,0,3-26 · 烟棕花边吊袜,MiliraAtelier_Item_Style18_06,MentalBreakThreshold,-0.02
+19-01,银光奢宴,19 · 碧蓝航线,社交影响力 +8%,55,0,0,,MiliraAtelier_Item_Style19_01,SocialImpact,0.08
+19-02,赤龙祥云,19 · 碧蓝航线,研究速度 +6%,60,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_Style19_02,ResearchSpeed,0.06
+19-03,银轮竞速,19 · 碧蓝航线,移动速度 +0.18 格/秒,50,0,0,3-26 · 烟棕花边吊袜,MiliraAtelier_Item_Style19_03,MoveSpeed,0.18
+19-04,绯绒兔影,19 · 碧蓝航线,交易价格改善 +2%,45,0,0,4-03 · 玫紫双条吊袜,MiliraAtelier_Item_Style19_04,TradePriceImprovement,0.02
+19-05,霜泉湿纱,19 · 碧蓝航线,精神崩溃临界值 -2%,40,0,0,,MiliraAtelier_Item_Style19_05,MentalBreakThreshold,-0.02
+19-06,浴巾黑绳,19 · 碧蓝航线,移动速度 +0.12 格/秒,45,0,0,,MiliraAtelier_Item_Style19_06,MoveSpeed,0.12
+19-07,乳牛甜心,19 · 碧蓝航线,烹饪速度 +8%,45,0,0,5-09 · 霜白蕾丝长袜,MiliraAtelier_Item_Style19_07,CookSpeed,0.08
+19-08,暗夜护理,19 · 碧蓝航线,治疗质量 +5%,50,0,0,4-04 · 烟灰连裤袜,MiliraAtelier_Item_Style19_08,MedicalTendQuality,0.05
+19-09,晴空网球,19 · 碧蓝航线,移动速度 +0.18 格/秒,45,0,0,,MiliraAtelier_Item_Style19_09,MoveSpeed,0.18
+19-10,霓光白兔,19 · 碧蓝航线,研究速度 +7%,50,0,0,3-26 · 烟棕花边吊袜,MiliraAtelier_Item_Style19_10,ResearchSpeed,0.07

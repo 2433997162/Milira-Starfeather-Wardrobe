@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MiliraAtelier_Figure>體型</MiliraAtelier_Figure>
+  <MiliraAtelier_Info>為這位成年米莉拉選擇外觀，按角色儲存。</MiliraAtelier_Info>
+
+  <MiliraAtelier_Change>選衣款</MiliraAtelier_Change>
+  <MiliraAtelier_Sock>選襪款</MiliraAtelier_Sock>
+  <MiliraAtelier_Match>搭配目前服裝</MiliraAtelier_Match>
+  <MiliraAtelier_Mode0>原體型</MiliraAtelier_Mode0>
+  <MiliraAtelier_Mode1>GPT 豐滿</MiliraAtelier_Mode1>
+  <MiliraAtelier_Mode2>飽滿 S</MiliraAtelier_Mode2>
+  <MiliraAtelier_Cosmetic>幻化</MiliraAtelier_Cosmetic>
+  <MiliraAtelier_CosmeticInfo>開啟目前人物的服裝幻化分頁。</MiliraAtelier_CosmeticInfo>
+</LanguageData>

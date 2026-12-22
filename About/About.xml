@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>米莉拉 · 星羽衣橱</name>
+  <packageId>local.milira.favorites</packageId>
+  <author>Milira Atelier / Gemini / Codex</author>
+  <modVersion>1.7.3</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>erdelf.HumanoidAlienRaces</packageId>
+      <displayName>Humanoid Alien Races</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=839005762</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ancot.MiliraRace</packageId>
+      <displayName>Milira Race</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3256974620</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>Ancot.MiliraRace</li>
+  </loadAfter>
+  <description>在米莉拉缝纫台使用「按款式下单」制作 254 款服装和 137 种袜装与腿饰，另有 96 款独立头饰。「最近添加」列出最新批次。支持成年女性米莉拉的原体型、GPT 丰满与饱满 S。体型由角色选择决定。幻化后按可见衣片匹配版型，隐藏装备和外挂配件不会重置体型。未适配的服装沿用自己的贴图，可能局部穿模。</description>
+</ModMetaData>

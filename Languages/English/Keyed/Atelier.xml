@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MiliraAtelier_Figure>Figure</MiliraAtelier_Figure>
+  <MiliraAtelier_Info>Choose the appearance of this adult Milira. The fitting is saved per pawn.</MiliraAtelier_Info>
+
+  <MiliraAtelier_Change>Choose outfit</MiliraAtelier_Change>
+  <MiliraAtelier_Sock>Choose hosiery</MiliraAtelier_Sock>
+  <MiliraAtelier_Match>Match current outfit</MiliraAtelier_Match>
+  <MiliraAtelier_Mode0>Original</MiliraAtelier_Mode0>
+  <MiliraAtelier_Mode1>GPT Full</MiliraAtelier_Mode1>
+  <MiliraAtelier_Mode2>Full S</MiliraAtelier_Mode2>
+  <MiliraAtelier_Cosmetic>Cosmetics</MiliraAtelier_Cosmetic>
+  <MiliraAtelier_CosmeticInfo>Open the selected character’s cosmetic apparel tab.</MiliraAtelier_CosmeticInfo>
+</LanguageData>

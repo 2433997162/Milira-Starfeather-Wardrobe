@@ -1,0 +1,32 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_Race"]/alienRace/raceRestriction/apparelList</xpath>
+    <value>
+      <li>Elegance_Milira_StarlightCorset</li>
+      <li>Elegance_Milira_CrimsonRoseDress</li>
+      <li>Elegance_Milira_IvoryFeatherCorset</li>
+      <li>Elegance_Milira_SuccubusCorset</li>
+      <li>Elegance_Milira_CrimsonQipao</li>
+      <li>Elegance_Milira_BlushLaceLingerie</li>
+      <li>Vespers_MiliraHabit</li>
+      <li>Aegis_MiliraForge</li>
+      <li>Brocade_MiliraIris</li>
+      <li>Aegis_MiliraGale</li>
+      <li>Salon_Milira_A1</li>
+      <li>Petal_Milira_F1</li>
+      <li>Petal_Milira_F2</li>
+      <li>Encore_Milira_CrimsonNightQipao</li>
+      <li>Encore_Milira_SunGoddessDress</li>
+      <li>Encore_Milira_LavenderMistDress</li>
+      <li>Encore_Milira_AdmiralUniform</li>
+      <li>Encore_Milira_NoirRoseGown</li>
+      <li>Encore_Milira_StarlightWitchDress</li>
+      <li>Encore_Milira_RavenFeatherGown</li>
+      <li>Encore_Milira_RingmasterTailcoat</li>
+      <li>Encore_Milira_ClassicMaidDress</li>
+      <li>Encore_Milira_PeacockCabaretDress</li>
+      <li>Encore_Milira_SuccubusBallgown</li>
+      <li>Encore_Milira_ChampagneRoseGown</li>
+    </value>
+  </Operation>
+</Patch>
