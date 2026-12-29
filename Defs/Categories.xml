@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category0</defName>
+    <label>3 · 礼裙</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category1</defName>
+    <label>4 · 短裙</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category2</defName>
+    <label>5 · 两件套</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category3</defName>
+    <label>6 · 连体衣</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category4</defName>
+    <label>7 · 斗篷</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category5</defName>
+    <label>8 · 短披挂</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category6</defName>
+    <label>9 · 通勤</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category7</defName>
+    <label>10 · 长裤</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category8</defName>
+    <label>11 · 和风</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category9</defName>
+    <label>12 · 制服</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category10</defName>
+    <label>13 · 皮装</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category11</defName>
+    <label>14 · 轻甲</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category12</defName>
+    <label>15 · 围裙</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category13</defName>
+    <label>16 · 运动</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category14</defName>
+    <label>17 · 短裤</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Category15</defName>
+    <label>配套袜装</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Series18</defName>
+    <label>18 · 碧蓝档案</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Headwear</defName>
+    <label>星羽衣橱 · 头饰</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MiliraAtelier_Series19</defName>
+    <label>19 · 碧蓝航线</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+</Defs>

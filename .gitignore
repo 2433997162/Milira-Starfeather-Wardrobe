@@ -1,0 +1,23 @@
+Assemblies/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.zip
+
+# Local production inputs, tools, exports and temporary files
+/assets/
+/mods/
+/outputs/
+/qa_reports/
+/tools/
+/work/
+**/__pycache__/
+
+/.env
+/.env.*
+/node_modules/
+
+
+# Private project notes
+/AGENTS.local.md
